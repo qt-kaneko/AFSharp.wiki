@@ -4,7 +4,7 @@ Int32 intValue: 10
 String stringValue: "hello"
 ```
 
-- Type can be omitted if needed
+- Also, type can be omitted
 ```cs
 intValue: 10
 stringValue: "hello"
