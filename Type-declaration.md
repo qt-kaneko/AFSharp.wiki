@@ -14,6 +14,7 @@ enum SomeEnum
 
 // ...
 ```
+> Less tabulation - more space for code
 
 - Types can implement interfaces or inherit another types using `:`:
 ```cs

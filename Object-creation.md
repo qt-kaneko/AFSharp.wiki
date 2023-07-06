@@ -3,7 +3,7 @@
 objectValue: Object()
 stringValue: String('a', 10)
 ```
-> Why to write `new` if there is no explicit heap/stack allocation
+> Why to write `new` if there is no explicit heap/stack allocation.
 
 - Also named arguments are supported using `name: value` syntax:
 ```cs

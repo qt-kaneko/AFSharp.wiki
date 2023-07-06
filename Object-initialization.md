@@ -21,3 +21,4 @@ someValue: SomeValue(
   SomeInt = 12 // Initialization
 )
 ```
+> If it is constructor-like thing, why not to put it in constructor?

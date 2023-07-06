@@ -36,6 +36,7 @@ public Int32 SomeProperty2:
   set; // Will set (backing field value)
 ;
 ```
+> Yep, field keyword we are waiting for 7 years in C#
 
 - You can also use shorten syntax. Singleline shorten syntax has implicit return:
 ```cs

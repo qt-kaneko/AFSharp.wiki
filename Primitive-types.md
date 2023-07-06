@@ -1,6 +1,6 @@
 - There are no _primitive_ types keywords in AF#
 
-> you won't have to specify type explicitly in most cases anyway
+> You won't have to specify type explicitly in most cases anyway
 
 | C# type | .NET type | | C# type | .NET type |
 |---------|-----------|-|---------|-----------|
@@ -17,6 +17,7 @@
 ```cs
 `some text`
 ```
+> Because there are cases when you need "" inside your string and to escape them everytime is meh.
 
 - Strings can be interpolated by default using `{}`
 ```cs
