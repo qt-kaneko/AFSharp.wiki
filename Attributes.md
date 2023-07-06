@@ -9,3 +9,4 @@ void SomeMethodWithAttribute():
   // ...
 ;
 ```
+> More standardization: why we have to choose how to write, single-line or multi-line.
