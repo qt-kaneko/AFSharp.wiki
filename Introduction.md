@@ -1,1 +1,0 @@
-This is AF# _specification_. To better understand what's going on here, you should know C#. The specification is divided into parts in the order like tutorial would be.
