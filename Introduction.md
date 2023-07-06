@@ -1,0 +1,1 @@
+This is AF# specification. To better understand what's going on here, you should know C#. The specification is divided into parts in the order like tutorial would be.
