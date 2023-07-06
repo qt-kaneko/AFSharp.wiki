@@ -1,4 +1,4 @@
-#### Types are file-scoped, you can't declare 2 types in single file:
+#### Types are file-scoped, you can't declare 2 types in single file
 ```cs
 class SomeClass
 
@@ -14,10 +14,10 @@ enum SomeEnum
 
 // ...
 ```
-> Less tabulation - more space for code.
-> More standardization: everyone thinks that one type per file is the best for readability.
+> Less tabulation - more space for code
+> More standardization: everyone thinks that one type per file is the best for readability
 
-#### Types can implement interfaces or inherit another types using `:`:
+#### Types can implement interfaces or inherit another types using `:`
 ```cs
 class SomeClass : IDisposable, SomeAnotherClass
 

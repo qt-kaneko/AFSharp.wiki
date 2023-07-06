@@ -1,4 +1,4 @@
-#### Generics have similar syntax to C++ templates, or to C# attributes:
+#### Generics have similar syntax to C++ templates, or to C# attributes
 ```cs
 <T>
 class SomeClassWithGeneric
@@ -19,4 +19,4 @@ void SomeMethodWith2GenericConstrains():
   // ...
 ;
 ```
-> Especially when you have a lot of generics with constrains your method declaration becomes really long, that's why now they are splitted.
+> Especially when you have a lot of generics with constrains your method declaration becomes really long, that's why now they are splitted

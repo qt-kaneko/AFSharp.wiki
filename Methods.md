@@ -1,4 +1,4 @@
-#### Method body is declared with `: ;`:
+#### Method body is declared with `: ;`
 ```cs
 class SomeClass
 
@@ -10,16 +10,16 @@ public void SomePublicMethod():
   // ...
 ;
 ```
-> More standardization: no more controversies where to set `{`.
+> More standardization: no more controversies where to set `{`
 
-#### Abstract and virtual methods can have no body:
+#### Abstract and virtual methods can have no body
 ```cs
 public virtual void SomeVirtualMethod();
 public abstract void SomeAbstractMethod();
 ```
-> So you dont have to write `virtual void Foo() {}`.
+> So you dont have to write `virtual void Foo() {}`
 
-#### If method is single line it has implicit return:
+#### If method is single line it has implicit return
 ```cs
 public Int32 SomeMethodWithReturn(): 10
 ```

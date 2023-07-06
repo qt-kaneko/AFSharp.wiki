@@ -1,4 +1,4 @@
-#### Fields are declared similar to variables:
+#### Fields are declared similar to variables
 ```cs
 class SomeClass
 
@@ -15,4 +15,4 @@ public Int32 SomeField: 30
 
 SomeBaseField = 20 // Sets base class field
 ```
-> So you won't have to create constructor to init fields.
+> So you won't have to create constructor to init fields

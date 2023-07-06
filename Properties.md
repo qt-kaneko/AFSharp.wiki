@@ -1,4 +1,4 @@
-#### Property declaration:
+#### Property declaration
 ```cs
 class SomeClass
 
@@ -18,7 +18,7 @@ public Int32 SomeAutoProperty2:
 ;
 ```
 
-#### You can use `field` keyword to access hidden backing field::
+#### You can use `field` keyword to access hidden backing field:
 ```cs
 class SomeClass
 
@@ -36,9 +36,9 @@ public Int32 SomeProperty2:
   set; // Will set (backing field value)
 ;
 ```
-> Yep, field keyword we are waiting for 7 years in C#.
+> Yep, field keyword we are waiting for 7 years in C#
 
-#### You can also use shorten syntax. Singleline shorten syntax has implicit return:
+#### You can also use shorten syntax. Singleline shorten syntax has implicit return
 ```cs
 class SomeClass
 

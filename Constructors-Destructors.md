@@ -1,4 +1,4 @@
-#### Constructors are declared with `this` keyword:
+#### Constructors are declared with `this` keyword
 ```cs
 class SomeClass
 
@@ -12,7 +12,7 @@ public this(Int32 someInt):
 ;
 ```
 
-#### Destructors are declared with `~this` syntax:
+#### Destructors are declared with `~this` syntax
 ```cs
 class SomeClass
 
@@ -20,4 +20,4 @@ class SomeClass
   // ...
 ;
 ```
-> So you won't have to write ThisLongTypeNameAgainAndAgain.
+> So you won't have to write ThisLongTypeNameAgainAndAgain

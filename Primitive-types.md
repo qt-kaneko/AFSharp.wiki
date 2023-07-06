@@ -17,7 +17,7 @@
 ```cs
 `some text`
 ```
-> Because there are cases when you need "" inside your string and to escape them everytime is meh.
+> Because there are cases when you need "" inside your string and to escape them everytime is meh
 
 #### Strings can be interpolated by default using `{}`
 ```cs
