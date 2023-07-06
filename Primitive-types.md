@@ -13,4 +13,4 @@
 | long    | Int64     | | dynamic | Object    |
 | ulong   | UInt64    | 
 
-- Strings are created using `text` instead of "text" syntax
+- Strings are created using \`text` instead of "text" syntax
