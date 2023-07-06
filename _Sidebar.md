@@ -1,37 +1,37 @@
 - ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
-- [_Primitive_ types](https://github.com/qt-kaneko/AFSharp/wiki/Primitive-types)
+- ### [_Primitive_ types](https://github.com/qt-kaneko/AFSharp/wiki/Primitive-types)
 
-- [Variables](https://github.com/qt-kaneko/AFSharp/wiki/Variables)
+- ### [Variables](https://github.com/qt-kaneko/AFSharp/wiki/Variables)
 
-- [Object creation](https://github.com/qt-kaneko/AFSharp/wiki/Object-creation)
+- ### [Object creation](https://github.com/qt-kaneko/AFSharp/wiki/Object-creation)
 
-- [Type declaration](https://github.com/qt-kaneko/AFSharp/wiki/Type-declaration)
+- ### [Type declaration](https://github.com/qt-kaneko/AFSharp/wiki/Type-declaration)
 
-- [Methods](https://github.com/qt-kaneko/AFSharp/wiki/Methods)
+- ### [Methods](https://github.com/qt-kaneko/AFSharp/wiki/Methods)
 
-- [Fields](https://github.com/qt-kaneko/AFSharp/wiki/Fields)
+- ### [Fields](https://github.com/qt-kaneko/AFSharp/wiki/Fields)
 
-- [Properties](https://github.com/qt-kaneko/AFSharp/wiki/Properties)
+- ### [Properties](https://github.com/qt-kaneko/AFSharp/wiki/Properties)
 
-- [Constructors](https://github.com/qt-kaneko/AFSharp/wiki/Constructors)
+- ### [Constructors](https://github.com/qt-kaneko/AFSharp/wiki/Constructors)
 
-- [Destructors](https://github.com/qt-kaneko/AFSharp/wiki/Destructors)
+- ### [Destructors](https://github.com/qt-kaneko/AFSharp/wiki/Destructors)
 
-- [Initializers](https://github.com/qt-kaneko/AFSharp/wiki/Initializers)
+- ### [Initializers](https://github.com/qt-kaneko/AFSharp/wiki/Initializers)
 
-- [Generics](https://github.com/qt-kaneko/AFSharp/wiki/Generics)
+- ### [Generics](https://github.com/qt-kaneko/AFSharp/wiki/Generics)
 
-- [Attributes](https://github.com/qt-kaneko/AFSharp/wiki/Attributes)
+- ### [Attributes](https://github.com/qt-kaneko/AFSharp/wiki/Attributes)
 
-- [Object initialization](https://github.com/qt-kaneko/AFSharp/wiki/Object-initialization)
+- ### [Object initialization](https://github.com/qt-kaneko/AFSharp/wiki/Object-initialization)
 
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
