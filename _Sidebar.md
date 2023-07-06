@@ -1,4 +1,4 @@
-- [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
+- ### [Introduction](https://github.com/qt-kaneko/AFSharp/wiki/Introduction)
 
 - [_Primitive_ types](https://github.com/qt-kaneko/AFSharp/wiki/Primitive-types)
 
