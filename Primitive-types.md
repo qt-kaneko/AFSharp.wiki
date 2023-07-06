@@ -1,4 +1,6 @@
-- There are no _primitive_ types keywords in AF# (you won't have to specify type explicitly in most cases anyway)
+- There are no _primitive_ types keywords in AF#
+
+> you won't have to specify type explicitly in most cases anyway
 
 | C# type | .NET type | | C# type | .NET type |
 |---------|-----------|-|---------|-----------|
@@ -10,3 +12,5 @@
 | uint    | UInt32    | | object  | Object    |
 | long    | Int64     | | dynamic | Object    |
 | ulong   | UInt64    | 
+
+- Strings are created using `text` instead of "text" syntax
