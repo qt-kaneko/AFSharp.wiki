@@ -14,7 +14,8 @@ enum SomeEnum
 
 // ...
 ```
-> Less tabulation - more space for code
+> Less tabulation - more space for code.
+> More standardization: everyone thinks that one type per file is the best for readability.
 
 - Types can implement interfaces or inherit another types using `:`:
 ```cs
