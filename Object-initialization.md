@@ -15,7 +15,6 @@ someValue: SomeValue(
   SomeInt = 12 // Initialization
 )
 ```
-:
 ```cs
 someValue: SomeValue(
   someAnotherInt: 10 // Named argument

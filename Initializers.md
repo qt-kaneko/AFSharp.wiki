@@ -13,7 +13,15 @@ public this(String someString):
   // ...
 ;
 ```
+> This is very handy when you have things like Dependency Injection
 
 Public API of SomeClass from this example will be
 - `SomeClass(Int32 someInt)`
 - `SomeClass(Int32 someInt, String someString)`
+
+- Initializers can be combined with base class field intialization [see](https://github.com/qt-kaneko/AFSharp/wiki/Fields)
+```cs
+class SomeClass(Int32 someInt) : SomeBaseClass
+
+SomeBaseField = someInt
+```

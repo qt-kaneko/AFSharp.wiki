@@ -18,3 +18,5 @@ void SomeMethodWithGenericConstrain():
 void SomeMethodWith2GenericConstrains():
   // ...
 ;
+```
+> Especially when you have a lot of generics with constrains your method declaration becomes really long, that's why now they are splitted.

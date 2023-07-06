@@ -20,4 +20,4 @@ class SomeClass
   // ...
 ;
 ```
-> So you won't have to write ThisLongTypeNameAgainAndAgain
+> So you won't have to write ThisLongTypeNameAgainAndAgain.
