@@ -13,3 +13,4 @@
 - [Attributes](https://github.com/qt-kaneko/AFSharp/wiki/Attributes)
 - [Object initialization](https://github.com/qt-kaneko/AFSharp/wiki/Object-initialization)
 - [Arrays](https://github.com/qt-kaneko/AFSharp/wiki/Arrays)
+- [Lambdas](https://github.com/qt-kaneko/AFSharp/wiki/Lambdas)

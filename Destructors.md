@@ -1,4 +1,4 @@
-- Destructors are declared with `~this` syntax
+- Destructors are declared with `~this` syntax:
 ```cs
 class SomeClass
 

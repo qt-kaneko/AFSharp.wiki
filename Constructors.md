@@ -1,4 +1,4 @@
-- Constructors are declared with `this` keyword
+- Constructors are declared with `this` keyword:
 ```cs
 class SomeClass
 

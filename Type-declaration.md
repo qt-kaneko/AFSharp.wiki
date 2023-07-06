@@ -1,29 +1,29 @@
-- Types are file-scoped, you can't declare 2 types in single file
+- Types are file-scoped, you can't declare 2 types in single file:
 ```cs
 class SomeClass
 
 // ...
 ```
-
+:
 ```cs
 struct SomeStruct
 
 // ...
 ```
-
+:
 ```cs
 enum SomeEnum
 
 // ...
 ```
 
-- Types can implement interfaces or inherit another types using `:`
+- Types can implement interfaces or inherit another types using `:`:
 ```cs
 class SomeClass : IDisposable, SomeAnotherClass
 
 // ...
 ```
-
+:
 ```cs
 struct SomeStruct : IDisposable
 
