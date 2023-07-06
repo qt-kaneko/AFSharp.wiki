@@ -4,13 +4,11 @@ class SomeClass
 
 // ...
 ```
-:
 ```cs
 struct SomeStruct
 
 // ...
 ```
-:
 ```cs
 enum SomeEnum
 
@@ -23,7 +21,6 @@ class SomeClass : IDisposable, SomeAnotherClass
 
 // ...
 ```
-:
 ```cs
 struct SomeStruct : IDisposable
 
