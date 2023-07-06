@@ -1,4 +1,4 @@
-- Method bodies are declarated with `: ;`
+- Method bodies are declared with `: ;`
 ```cs
 class SomeClass
 
