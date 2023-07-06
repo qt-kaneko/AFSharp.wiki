@@ -1,4 +1,4 @@
-- Initializer is public constructor that is applied before any other constructor:
+#### Initializer is public constructor that is applied before any other constructor:
 ```cs
 class SomeClass(Int32 someInt)
 

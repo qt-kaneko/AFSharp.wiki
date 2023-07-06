@@ -1,4 +1,4 @@
-- Fields are declared similar to variables:
+#### Fields are declared similar to variables:
 ```cs
 class SomeClass
 
@@ -7,7 +7,7 @@ public Int32 SomeInitializedField: 10
 public SomeOmittedTypeField: 20
 ```
 
-- You can set base class fields using `=`
+#### You can set base class fields using `=`
 ```cs
 class SomeClass : SomeBaseClass
 

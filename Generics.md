@@ -1,4 +1,4 @@
-- Generics have similar syntax to C++ templates, or to C# attributes:
+#### Generics have similar syntax to C++ templates, or to C# attributes:
 ```cs
 <T>
 class SomeClassWithGeneric
