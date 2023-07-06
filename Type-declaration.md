@@ -17,7 +17,7 @@ enum SomeEnum
 // ...
 ```
 
-- Types can implement interfaces or inherit another types with :
+- Types can implement interfaces or inherit another types using `:`
 ```cs
 class SomeClass : IDisposable, SomeAnotherClass
 
