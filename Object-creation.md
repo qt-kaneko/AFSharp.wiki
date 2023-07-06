@@ -4,7 +4,7 @@ objectValue: Object()
 stringValue: String('a', 10)
 ```
 
-- Also named arguments supported using `name: value` syntax
+- Also named arguments are supported using `name: value` syntax
 ```cs
 stringValue: String(c: 'a', count: 10)
 ```
