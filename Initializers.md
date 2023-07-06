@@ -13,7 +13,7 @@ public this(String someString):
   // ...
 ;
 ```
-> This is very handy when you have things like Dependency Injection
+> This is very handy when you have things like Dependency Injection.
 
 Public API of SomeClass from this example will be
 - `SomeClass(Int32 someInt)`
