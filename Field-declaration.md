@@ -1,4 +1,4 @@
-- Fields are declarated similar to variables
+- Fields are declared similar to variables
 ```cs
 class SomeClass
 
