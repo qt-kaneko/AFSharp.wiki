@@ -1,4 +1,4 @@
-- There are no _primitive_ types keywords in AF#
+#### There are no _primitive_ types keywords in AF#
 
 > You won't have to specify type explicitly in most cases anyway
 
@@ -13,13 +13,13 @@
 | long    | Int64     | | dynamic | Object    |
 | ulong   | UInt64    | 
 
-- Strings are created using \`text` instead of "text" syntax
+#### Strings are created using \`text` instead of "text" syntax
 ```cs
 `some text`
 ```
 > Because there are cases when you need "" inside your string and to escape them everytime is meh.
 
-- Strings can be interpolated by default using `{}`
+#### Strings can be interpolated by default using `{}`
 ```cs
 `some {value} text`
 ```
