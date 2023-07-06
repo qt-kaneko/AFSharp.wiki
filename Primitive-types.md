@@ -14,3 +14,11 @@
 | ulong   | UInt64    | 
 
 - Strings are created using \`text` instead of "text" syntax
+```cs
+`some text`
+```
+
+- Strings can be interpolated by default using `{}`
+```cs
+`some {value} text`
+```
