@@ -2,7 +2,7 @@
 ```cs
 class SomeClass(Int32 someInt)
 
-Int32 _someInt = someInt // You can use initializer arguments
+Int32 _someInt: someInt // You can use initializer arguments
                          // to inititalize fields
 
 public this():
